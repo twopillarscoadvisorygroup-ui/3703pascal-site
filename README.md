@@ -1,5 +1,7 @@
 # 3703 Pascal website
 
+Live at https://3703pascal.com (GitHub Pages, HTTPS enforced).
+
 One-page affiliate site for CreditBuilderIQ (plain HTML/CSS/JS, no build step).
 
 - Preview locally: `python3 serve.py 8091`, then open http://localhost:8091
